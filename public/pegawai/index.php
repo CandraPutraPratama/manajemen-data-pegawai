@@ -66,6 +66,12 @@ $pegawai = $stmt->fetchAll(PDO::FETCH_ASSOC);
         <a href="tambah.php" class="btn btn-primary">
             Tambah Pegawai
         </a>
+        <a 
+            href="hapus.php?id=<?= $row["id"]; ?>" 
+            class="btn btn-danger btn-sm"
+            onclick="return confirm('Yakin ingin menghapus data ini?')">
+            Hapus
+        </a>
     </div>
 
     <form method="GET" class="row mb-3">

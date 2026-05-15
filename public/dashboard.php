@@ -48,7 +48,7 @@ $totalPegawai = $queryPegawai->fetch(PDO::FETCH_ASSOC)["total"];
                 <div class="card-body">
                     <h5>Total Pegawai</h5>
                     <h2><?= $totalPegawai; ?></h2>
-                    <a href="../pegawai/index.php" class="btn btn-primary btn-sm">
+                    <a href="pegawai/index.php" class="btn btn-primary btn-sm">
                         Lihat Data Pegawai
                     </a>
                 </div>

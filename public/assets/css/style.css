@@ -1,0 +1,36 @@
+body {
+  background-color: #f5f7fb;
+}
+
+.navbar {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.card {
+  border-radius: 12px;
+}
+
+.card-header {
+  border-radius: 12px 12px 0 0 !important;
+}
+
+.table th {
+  white-space: nowrap;
+}
+
+.btn {
+  border-radius: 8px;
+}
+
+.form-control,
+.form-select {
+  border-radius: 8px;
+}
+
+.page-title {
+  font-weight: 700;
+}
+
+.text-small {
+  font-size: 14px;
+}

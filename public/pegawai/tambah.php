@@ -13,6 +13,7 @@ if (!isset($_SESSION["admin"])) {
     <meta charset="UTF-8">
     <title>Tambah Pegawai</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
 </head>
 <body class="bg-light">
 

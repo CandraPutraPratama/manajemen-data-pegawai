@@ -26,35 +26,15 @@ if (!$pegawai) {
     header("Location: index.php");
     exit;
 }
+
+$pageTitle = "Detail Pegawai - Sistem Pegawai";
+$baseUrl = "../";
+
+require_once "../../templates/header.php";
 ?>
 
-<!DOCTYPE html>
-<html lang="id">
-<head>
-    <meta charset="UTF-8">
-    <title>Detail Pegawai</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="../assets/css/style.css">
-</head>
-<body class="bg-light">
-
-<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
-    <div class="container">
-        <a class="navbar-brand fw-bold" href="../dashboard.php">
-            Sistem Pegawai
-        </a>
-
-        <div>
-            <span class="text-white me-3">
-                Halo, <?= $_SESSION["admin"]["nama"]; ?>
-            </span>
-            <a href="../logout.php" class="btn btn-light btn-sm">Logout</a>
-        </div>
-    </div>
-</nav>
-
 <div class="container mt-4">
-    <h3>Detail Pegawai</h3>
+    <h3 class="page-title">Detail Pegawai</h3>
     <p class="text-muted">Informasi lengkap data pegawai.</p>
 
     <div class="card shadow-sm border-0">
@@ -113,5 +93,4 @@ if (!$pegawai) {
     </div>
 </div>
 
-</body>
-</html>
+<?php require_once "../../templates/footer.php"; ?>

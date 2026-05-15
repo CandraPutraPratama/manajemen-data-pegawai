@@ -8,6 +8,9 @@ if (!isset($_SESSION["admin"])) {
 
 require_once "../../config/database.php";
 
+$pageTitle = "Data Pegawai - Sistem Pegawai";
+$baseUrl = "../";
+
 $keyword = "";
 
 if (isset($_GET["keyword"])) {
@@ -30,48 +33,19 @@ if (isset($_GET["keyword"])) {
 }
 
 $pegawai = $stmt->fetchAll(PDO::FETCH_ASSOC);
+
+require_once "../../templates/header.php";
 ?>
-
-<!DOCTYPE html>
-<html lang="id">
-<head>
-    <meta charset="UTF-8">
-    <title>Data Pegawai</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="../assets/css/style.css">
-</head>
-<body class="bg-light">
-
-<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
-    <div class="container">
-        <a class="navbar-brand fw-bold" href="../dashboard.php">
-            Sistem Pegawai
-        </a>
-
-        <div>
-            <span class="text-white me-3">
-                Halo, <?= $_SESSION["admin"]["nama"]; ?>
-            </span>
-            <a href="../logout.php" class="btn btn-light btn-sm">Logout</a>
-        </div>
-    </div>
-</nav>
 
 <div class="container mt-4">
     <div class="d-flex justify-content-between align-items-center mb-3">
         <div>
-            <h3>Data Pegawai</h3>
+            <h3 class="page-title">Data Pegawai</h3>
             <p class="text-muted mb-0">Kelola data pegawai perusahaan.</p>
         </div>
 
         <a href="tambah.php" class="btn btn-primary">
             Tambah Pegawai
-        </a>
-        <a 
-            href="hapus.php?id=<?= $row["id"]; ?>" 
-            class="btn btn-danger btn-sm"
-            onclick="return confirm('Yakin ingin menghapus data ini?')">
-            Hapus
         </a>
     </div>
 
@@ -168,5 +142,4 @@ $pegawai = $stmt->fetchAll(PDO::FETCH_ASSOC);
     </div>
 </div>
 
-</body>
-</html>
+<?php require_once "../../templates/footer.php"; ?>
